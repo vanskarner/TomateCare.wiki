@@ -1,1 +1,1 @@
-Images about the development of the SqueezeNet model in Tensorflow
+- [Images about the development of the SqueezeNet model in Tensorflow](https://github.com/vanskarner/TomateCare/wiki/Images-about-SqueezeNet)
