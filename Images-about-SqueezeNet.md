@@ -1,0 +1,3 @@
+SqueezeNet is a convolutional neural network designed to be smaller and more efficient than models such as AlexNet, presented in the paper ["SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size"](https://arxiv.org/abs/1602.07360v4). It uses fire modules that combine 1x1 and 3x3 convolution layers to reduce parameters. Despite its compact size, it achieves accuracy comparable to larger networks, ideal for devices with memory and processing limitations.
+
+![architecture_squeezenet](https://github.com/vanskarner/TomateCare/assets/39975255/ee8cc00a-d0c1-48a0-ada4-185886f970df)
